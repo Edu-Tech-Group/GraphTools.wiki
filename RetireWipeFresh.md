@@ -6,6 +6,6 @@ In de csv voeg je volgende kolommen toe (Action is verplicht, de rest is optione
 
 Je mag hier ook TRUE en FALSE leeglaten voor KeepEnrollmentData en KeepUserData waar je dat wilt.
 
-Start GroupTags.exe en geef de bestandslocatie in.
+Start RetireWipeFresh.exe en geef de bestandslocatie in.
 
 Volg de instructies om je aan te melden met Microsoft.
