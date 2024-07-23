@@ -3,6 +3,8 @@ In [Endpoint Manager](endpoint.microsoft.com) exporteer de lijst met toestellen:
 
 In de csv file pas je de Group tags aan naar de gewenste tags.
 
+Als je de device name wilt aanpassen, voeg je een kolom `Devicename` toe met de de gewenste naam per toestel
+
 Start GroupTags.exe en geef de bestandslocatie in.
 
 Volg de instructies om je aan te melden met Microsoft.
